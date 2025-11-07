@@ -10,11 +10,8 @@ body {
 
 main {
   display: flex;
-  width: 75%;
-  height: 75%;
-  /* justify-self: center;
-  align-self: center; */
-  gap: calc(var(--cell-size) / 8);
+  justify-self: center;
+  align-self: center;
   flex-wrap: wrap;
 }
 
@@ -26,8 +23,9 @@ div {
 }
 
 #new-pad-btn {
-  width: calc(var(--cell-size) * 5);
+  width: calc(var(--cell-size) * 2.5);
   height: var(--cell-size);
   margin: 8px;
   align-self: center;
+  flex-shrink: 0;
 }
